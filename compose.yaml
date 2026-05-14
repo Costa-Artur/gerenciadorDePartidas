@@ -1,0 +1,7 @@
+﻿services:
+  gerenciadordepartidas:
+    image: gerenciadordepartidas
+    build:
+      context: .
+      dockerfile: GerenciadorDePartidas/Dockerfile
+

@@ -1,0 +1,6 @@
+@GerenciadorDePartidas_HostAddress = http://localhost:5109
+
+GET {{GerenciadorDePartidas_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
